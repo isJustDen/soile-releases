@@ -1,7 +1,7 @@
 {
-    "versionCode":  7,
-    "versionName":  "0.6.0",
-    "apk":  "https://github.com/isJustDen/soile-releases/releases/download/v0.6.0/soile.apk",
-    "sha256":  "120ab8f125150e0fd8c7c4ec7b6fbf9a3178d5250431ca5964f42e04ccc95206",
-    "notes":  "0.6.0: новый голос (Silero: Жазира и Жадира); пробный урок по шагам (урок 7) на полчаса; обновление докачивается после обрывов связи."
+    "versionCode":  9,
+    "versionName":  "0.7.0",
+    "apk":  "https://github.com/isJustDen/soile-releases/releases/download/v0.7.0/soile.apk",
+    "sha256":  "839c0305f1c4fdada4e2d88a9c43cc3b0830ddbd23f2e57dc7a00fd58da31b37",
+    "notes":  "0.7.0: курс начат заново (прогресс прошлого обнулён один раз); глава 1 «Новый коллектив» в новой форме: разминка, сцена, практика, разговор; тест уровня на 30 вопросов; цвета «Степной рассвет» и первая планета; «Пары» с кнопкой проверки; «Найди ошибку» из трёх предложений."
 }
