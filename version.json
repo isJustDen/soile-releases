@@ -1,7 +1,7 @@
 {
-  "versionCode": 0,
-  "versionName": "",
-  "apk": "",
-  "sha256": "",
-  "notes": ""
+    "versionCode":  1,
+    "versionName":  "0.1.0",
+    "apk":  "https://github.com/isJustDen/soile-releases/releases/download/v0.1.0/soile.apk",
+    "sha256":  "1dee379271ee1de4cd06ff8149d63b17acb5482851263520e72c69a52a67e911",
+    "notes":  "0.1.0: первая версия. 12 уроков, повторение, озвучка, тесты модулей, обновления и журнал сбоев."
 }
