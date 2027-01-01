@@ -1,7 +1,7 @@
 {
-    "versionCode":  4,
-    "versionName":  "0.4.0",
-    "apk":  "https://github.com/isJustDen/soile-releases/releases/download/v0.4.0/soile.apk",
-    "sha256":  "a63d196e32f850f3b967b7aaf92c533ecca99d3e7b853e6b36a61458d79eda70",
-    "notes":  "0.4.0: по 3 новых урока в каждом модуле A1 с диалогами и текстами; в уроках около 20% повторения пройденного в новом виде."
+    "versionCode":  5,
+    "versionName":  "0.5.0",
+    "apk":  "https://github.com/isJustDen/soile-releases/releases/download/v0.5.0/soile.apk",
+    "sha256":  "2b92adf1637f097587857fb33a98aff0947aa3bbfa556da237f4125dbf6e4808",
+    "notes":  "0.5.0: тёмная тема; модуль «Сравниваем» и по 3 новых урока в модулях «Прямо сейчас», «Хочу, могу, надо»."
 }
