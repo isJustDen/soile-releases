@@ -1,7 +1,7 @@
 {
-    "versionCode":  2,
-    "versionName":  "0.2.0",
-    "apk":  "https://github.com/isJustDen/soile-releases/releases/download/v0.2.0/soile.apk",
-    "sha256":  "1b0c209868fb8d0cfd7509ca0a05931f4711a94580f09ccee93a9bdbc7ba6e38",
-    "notes":  "0.2.0: новое оформление, 9 уроков A2, озвучка медленнее и ровнее, звук не обрезается в начале и конце."
+    "versionCode":  3,
+    "versionName":  "0.3.0",
+    "apk":  "https://github.com/isJustDen/soile-releases/releases/download/v0.3.0/soile.apk",
+    "sha256":  "831b1db5decd609085bbe52542122999efb48d2e04ce9bc5f554e30e3fe17698",
+    "notes":  "0.3.0: главный экран с вкладками «Словарь», «Настройки», «Профиль»; вводные перед блоками; кнопка подсказки; варианты ответов сложнее; задания на белых карточках. Уроки A1 13–25, примеры из живой речи."
 }
