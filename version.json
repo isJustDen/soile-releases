@@ -1,7 +1,7 @@
 {
-    "versionCode":  5,
-    "versionName":  "0.5.0",
-    "apk":  "https://github.com/isJustDen/soile-releases/releases/download/v0.5.0/soile.apk",
-    "sha256":  "2b92adf1637f097587857fb33a98aff0947aa3bbfa556da237f4125dbf6e4808",
-    "notes":  "0.5.0: тёмная тема; модуль «Сравниваем» и по 3 новых урока в модулях «Прямо сейчас», «Хочу, могу, надо»."
+    "versionCode":  7,
+    "versionName":  "0.6.0",
+    "apk":  "https://github.com/isJustDen/soile-releases/releases/download/v0.6.0/soile.apk",
+    "sha256":  "120ab8f125150e0fd8c7c4ec7b6fbf9a3178d5250431ca5964f42e04ccc95206",
+    "notes":  "0.6.0: новый голос (Silero: Жазира и Жадира); пробный урок по шагам (урок 7) на полчаса; обновление докачивается после обрывов связи."
 }
